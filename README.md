@@ -8,5 +8,5 @@
                                                                
 <img width="2048" height="157" alt="tumblr_f0549c9b138f9b687b9a190104d6e2e5_69c88b0a_2048 (1)" src="https://github.com/user-attachments/assets/c22333a4-ad8a-45fc-9a68-d7e2b4266aef" />
                                                                                                                       
-<center>            dont b afraid to talk to me i promise im very cool ok? ok. </center>
+<center>            dont b afraid to talk to me i promise im very cool ok? ok.                                       </center>
 <center>   i <3 <b>b</b>ully, <b>half</b>-<i>life</i>, homestuck && venture bros !! </center>
