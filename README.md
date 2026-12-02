@@ -10,4 +10,3 @@
                                                                                                                       
 <center>            dont b afraid to talk to me i promise im very cool ok? ok. </center>
 <center>                     i <3 <b>b</b>ully, <b>half</b>-<i>life</i>, homestuck && venture bros !! </center>
-                                                             4 more info, check out my strawpage --> https://h8bullworth.straw.page
