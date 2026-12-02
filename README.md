@@ -2,7 +2,7 @@
 <center>                            <img width="500" height="358" alt="1be67c6906a1a036eb6f20f185fedf53" src="https://github.com/user-attachments/assets/cfb23de1-b918-4ccf-8429-23673ed06487" />
  </center>
 
-<center>                       ‎ـــــــــــــــــــﮩ٨ـ                                      </center>
+<center>                       ‎ـــــــــــــــــــﮩ٨ـ </center>
 <center>                  <i>ry</i>ker <sub>or</sub> ga<i>ry</i>   . ˚ `   any prns          </center>
 <center>               <b>coping</b>link . ocd <sub>&</sub> bpd </center>
                                                                
