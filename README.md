@@ -2,9 +2,9 @@
 <center>                            <img width="500" height="358" alt="1be67c6906a1a036eb6f20f185fedf53" src="https://github.com/user-attachments/assets/cfb23de1-b918-4ccf-8429-23673ed06487" />
  </center>
 
-<center>                       ‎ـــــــــــــــــــﮩ٨ـ </center>
-<center>                  <i>ry</i>ker <sub>or</sub> ga<i>ry</i>   . ˚ `   any prns          </center>
-<center>               <b>coping</b>link . ocd <sub>&</sub> bpd </center>
+<center>                       ‎ـــــــــــــــــــﮩ٨ـ                                                                     </center>
+<center><i>ry</i>ker <sub>or</sub> ga<i>ry</i>   . ˚ `   any prns          </center>
+<center><b>coping</b>link . ocd <sub>&</sub> bpd </center>
                                                                
 <img width="2048" height="157" alt="tumblr_f0549c9b138f9b687b9a190104d6e2e5_69c88b0a_2048 (1)" src="https://github.com/user-attachments/assets/c22333a4-ad8a-45fc-9a68-d7e2b4266aef" />
                                                                                                                       
